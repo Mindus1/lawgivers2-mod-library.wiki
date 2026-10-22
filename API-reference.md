@@ -23,7 +23,7 @@
 
 | Member | Description |
 |---|---|
-| `CreateWindow(name, title, width)` | A centered window above everything else, with a dark backdrop that closes it. Starts closed. |
+| `CreateWindow(name, title, width)` | A centered window above everything else, with a dark backdrop. Clicking the backdrop, Escape or the game's Close key closes it. Starts closed. |
 | `CreatePanel(parent, title, width)` | A light panel with a grey title bar. Put your content into `Body`. |
 | `CreateSwitchRow(parent, name, details, on, switched)` | A row with a name, a grey details line and a switch. Every second row is slightly darker. |
 | `SwitchRowLike(list, rowToMatch, name, on, switched, below, textToMatch)` | A switch row that looks like one more row of a list in the game's own windows. Call it on every refresh. |

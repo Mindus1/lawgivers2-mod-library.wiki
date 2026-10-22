@@ -18,7 +18,7 @@ GameMenus.AddButton("MyMod", () => "My Mod", () =>
 
 ## Windows
 
-`GameUi.CreateWindow(name, title, width)` makes a window in the middle of the screen, above the game's own windows, with a dark backdrop. Clicking the backdrop closes it. It starts closed: call `Open()` and `Close()`, or check `IsOpen`.
+`GameUi.CreateWindow(name, title, width)` makes a window in the middle of the screen, above the game's own windows, with a dark backdrop. Clicking the backdrop closes it, and so do Escape and the game's Close key: they close the window on top, and the game doesn't see that press, so the pause menu underneath stays as it is. It starts closed: call `Open()` and `Close()`, or check `IsOpen`.
 
 The window is a [[panel|UI parts]] (`window.Panel`), so you fill `window.Panel.Body` like any other panel. It's the same in the main menu and in a running game.
 
